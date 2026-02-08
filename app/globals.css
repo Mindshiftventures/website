@@ -1,13 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
 @import "tailwindcss";
 
 :root {
-  --color-background: #FFFFFF;
-  --color-surface: #F5F5F7;
-  --color-foreground: #1D1D1F;
-  --color-muted: #86868B;
-  --color-border: #D2D2D7;
-  --color-primary: #0071E3;
-  --color-primary-hover: #0077ED;
+  --color-background: #F5F5F5;
+  --color-surface: #FFFFFF;
+  --color-foreground: #1A1A1A;
+  --color-muted: #6B7280;
+  --color-border: #1A1A1A;
+  --color-accent: #FF008A;
+  --color-accent-dark: #CC006E;
 }
 
 * {
@@ -19,7 +20,7 @@ html {
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
   color: var(--color-foreground);
   background: var(--color-background);
   -webkit-font-smoothing: antialiased;
@@ -27,6 +28,11 @@ body {
 }
 
 ::selection {
-  background: var(--color-primary);
+  background: var(--color-accent);
   color: white;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }

@@ -1,39 +1,24 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import Navigation from "@/components/Navigation";
+import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Mindshift Ventures | Technology Development & Venture Building",
-  description: "Mindshift Ventures is a UK-based technology studio building innovative software products and partnering with ambitious founders to bring ideas to life.",
-  keywords: ["technology", "software development", "venture building", "UK", "startup", "mobile apps", "web development"],
-  authors: [{ name: "Mindshift Ventures" }],
-  openGraph: {
-    title: "Mindshift Ventures",
-    description: "Building the future, one venture at a time.",
-    url: "https://mindshiftventures.uk",
-    siteName: "Mindshift Ventures",
-    locale: "en_GB",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Mindshift Ventures",
-    description: "Building the future, one venture at a time.",
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  title: "Mindshift Ventures | Technology Ventures Studio",
+  description: "Technology ventures studio building AI-powered products and services. Engineering freedom through technology and innovation.",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="en">
-      <body className="antialiased">
+      <body className="font-mono">
+        <Navigation />
         {children}
+        <Footer />
       </body>
     </html>
   );
